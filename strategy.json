@@ -1,6 +1,6 @@
 {
   "matrix": {
-    "os": ["macos-14", "ubuntu-latest", "windows-latest"],
+    "os": ["macos-26-intel", "ubuntu-latest", "windows-latest"],
     "python": ["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
   }
 }
